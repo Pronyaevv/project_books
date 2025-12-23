@@ -1,7 +1,6 @@
-# project_books
-Тема 3. Книги.
-Ссылка на даталенс: https://datalens.yandex/teznucrr00zud
-Ссылка на гугл-колаб: https://colab.research.google.com/drive/1o5WpAj7bWFMC0SKMHMA0wI1gJWZI0vQj?usp=sharing
+# project_books Тема 3. Книги.
+### Ссылка на даталенс: https://datalens.yandex/teznucrr00zud
+### Ссылка на гугл-колаб: https://colab.research.google.com/drive/1o5WpAj7bWFMC0SKMHMA0wI1gJWZI0vQj?usp=sharing
 
 # Описание данных
 Датасет содержит информацию о книгах
